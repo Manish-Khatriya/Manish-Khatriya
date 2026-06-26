@@ -14,7 +14,7 @@
 - 🌱 Currently exploring **Dart, Firebase**, and **Mobile App Optimization**
 - 💬 Ask me about **Flutter**, **Java**, or building cross-platform apps
 - 📫 Reach me: [manishkhatriya5@gmail.com](mailto:manishkhatriya5@gmail.com)  
-- 📄 [Resume](https://drive.google.com/file/d/1TifL5pSuf-eNW-WUYQlxYQEmuekSFBe2/view?usp=sharing) | [Portfolio](https://manish-khatriya.github.io/My-Portfolio---2025/)
+- 📄 [Resume](https://drive.google.com/file/d/1nZpAWI65_la8udNdYG2LZGxbsH7aLRb-/view?usp=sharing) | [Portfolio](https://manish-khatriya.github.io/My-Portfolio---2025/)
 - * 🚀 During my internship at **SGSVPS NGO (Sep 2025 – Jan 2026)**, I contributed to the development of two Flutter applications:
 
   * **Trendify – Fashion Shop App**: https://github.com/nikhil-sanjivani/105-Fashion-Firebase-
